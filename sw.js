@@ -1,5 +1,5 @@
-const CACHE = 'lait-moi-shell-v7';
-const SHELL = ['/', '/index.html', '/styles.css?v=7', '/app.js?v=5', '/manifest.webmanifest', '/icon.svg'];
+const CACHE = 'lait-moi-shell-v8';
+const SHELL = ['/', '/index.html', '/styles.css?v=8', '/app.js?v=6', '/manifest.webmanifest', '/icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
