@@ -1,5 +1,5 @@
-const CACHE = 'milk-and-me-shell-v17';
-const SHELL = ['/', '/index.html', '/styles.css?v=11', '/app.js?v=15', '/manifest.webmanifest', '/icon.svg'];
+const CACHE = 'milk-and-me-shell-v18';
+const SHELL = ['/', '/index.html', '/styles.css?v=12', '/app.js?v=16', '/manifest.webmanifest', '/icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
