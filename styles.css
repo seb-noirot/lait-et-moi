@@ -33,3 +33,7 @@
 :root[data-theme="dark"] .secondary-button{background:#302638;color:#f8eff8}
 @media(max-width:420px){.mode-picker button{font-size:10px;padding:9px 3px}.bottom-nav{width:calc(100% - 36px);min-height:54px}.nav-item{min-width:40px}.nav-add{width:42px;height:42px}.hero-ring{width:152px;height:152px}.hero-card.hero-ring-card{padding:9px 10px 6px}}
 .quick-actions.single-action{grid-template-columns:1fr}.quick-actions.single-action .action-card{min-height:76px}
+
+/* Full, day-grouped journal history */
+.history-header{display:flex;align-items:baseline;justify-content:space-between;margin:24px 2px 11px}.history-header h2{font-size:18px;margin:0}.history-header>span,.history-day-heading>span{font-size:11px;color:var(--muted)}.history-list{display:grid;gap:20px;padding-bottom:92px}.history-day{display:grid;gap:8px}.history-day-heading{display:flex;align-items:baseline;justify-content:space-between;padding:0 3px}.history-day-heading h3{font-size:13px;text-transform:capitalize;color:var(--muted);margin:0}.session-row{grid-template-columns:39px minmax(0,1fr) auto 12px}.session-info{min-width:0}.session-open-indicator{font-size:22px;line-height:1;color:var(--muted);opacity:.72}.session-row:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+:root[data-theme="dark"] .history-day-heading h3{color:var(--muted)}
