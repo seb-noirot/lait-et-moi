@@ -32,3 +32,4 @@
 :root[data-theme="dark"] .editor-actions{background:linear-gradient(180deg,#17131b00,#17131b 22%)}
 :root[data-theme="dark"] .secondary-button{background:#302638;color:#f8eff8}
 @media(max-width:420px){.mode-picker button{font-size:10px;padding:9px 3px}.bottom-nav{width:calc(100% - 36px);min-height:54px}.nav-item{min-width:40px}.nav-add{width:42px;height:42px}.hero-ring{width:152px;height:152px}.hero-card.hero-ring-card{padding:9px 10px 6px}}
+.quick-actions.single-action{grid-template-columns:1fr}.quick-actions.single-action .action-card{min-height:76px}
