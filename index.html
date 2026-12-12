@@ -10,24 +10,21 @@
     <meta name="description" content="Un journal d’allaitement et de tirage simple, privé et utilisable hors ligne." />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/styles.css?v=5" />
+    <link rel="stylesheet" href="/styles.css?v=6" />
     <title>Lait & Moi</title>
   </head>
   <body>
     <div id="app" class="app-shell">
-      <header class="topbar">
-        <a class="brand" href="#journal" aria-label="Lait & Moi, accueil"><span class="brand-mark">♡</span><span>Lait & Moi</span></a>
-        <div class="top-actions"><button class="icon-button" id="install-button" aria-label="Installer l’application" hidden>↓</button><button class="icon-button" id="profile-shortcut" aria-label="Profil">♙</button></div>
-      </header>
       <main id="view" class="view" tabindex="-1"></main>
       <nav class="bottom-nav" aria-label="Navigation principale">
         <button class="nav-item active" data-tab="journal"><span class="nav-icon">⌂</span><span data-i18n="nav_journal">Journal</span></button>
         <button class="nav-item" data-tab="stats"><span class="nav-icon">▥</span><span data-i18n="nav_stats">Stats</span></button>
         <button class="nav-add" id="add-session" aria-label="Ajouter une session">＋</button>
+        <button class="nav-item nav-theme" data-action="toggle-theme" aria-label="Activer le thème sombre"><span class="nav-icon">☾</span><span>Thème</span></button>
         <button class="nav-item" data-tab="profile"><span class="nav-icon">♙</span><span data-i18n="nav_profile">Profil</span></button>
       </nav>
     </div>
     <div id="modal-root"></div>
-    <script src="/app.js?v=4" defer></script>
+    <script src="/app.js?v=5" defer></script>
   </body>
 </html>
