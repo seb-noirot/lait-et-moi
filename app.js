@@ -102,5 +102,4 @@ let allowExitBack=false;
 const armBackGuard=()=>history.pushState({milkAndMeBackGuard:true},'',location.href);
 armBackGuard();
 window.addEventListener('popstate',()=>{if(allowExitBack){allowExitBack=false;return}if(draft){if(JSON.stringify(draft)!==JSON.stringify(draftBaseline)&&!confirm(t('leaveUnsaved'))){armBackGuard();lastBackAt=0;return}modalRoot.innerHTML='';draft=null;draftBaseline=null;picker=null;activeTab='journal';render();lastBackAt=0;armBackGuard();return}if(activeTab!=='journal'){activeTab='journal';render();lastBackAt=0;armBackGuard();return}const now=Date.now();if(lastBackAt&&now-lastBackAt<=2000){lastBackAt=0;allowExitBack=true;history.back();return}lastBackAt=now;toast(t('pressBackAgain'));armBackGuard()});
-render();lastBackAt=0;armBackGuard();return}if(activeTab!=='journal'){activeTab='journal';render();lastBackAt=0;armBackGuard();return}const now=Date.now();if(lastBackAt&&now-lastBackAt<=2000){lastBackAt=0;allowExitBack=true;history.back();return}lastBackAt=now;toast(t('pressBackAgain'));armBackGuard()});
 render();
