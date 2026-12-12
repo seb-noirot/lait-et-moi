@@ -1,0 +1,13 @@
+{
+  "name": "Lait & Moi — Journal d’allaitement",
+  "short_name": "Lait & Moi",
+  "description": "Journal privé d’allaitement et de tirage, utilisable hors ligne.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100e15",
+  "theme_color": "#100e15",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
